@@ -1,0 +1,13 @@
+# Core versions printed by the original Colab run (CUDA 13.0 builds of torch/torchvision).
+# Prefer the matching Colab GPU runtime; CUDA builds depend on the platform.
+torch==2.14.1
+torchvision==0.29.1
+transformers==5.25.1
+peft==0.22.0
+huggingface-hub>=0.25.0,<2.0
+# Versions not recorded in the notebook:
+numpy
+pandas
+matplotlib
+scikit-learn
+Pillow
